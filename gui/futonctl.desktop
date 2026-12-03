@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=futonctl
+Comment=ThinkPad fan control
+Exec=futonctl-gui
+Icon=io.github.hildanku.futonctl
+Terminal=false
+Categories=System;Settings;
+Keywords=fan;thinkpad;thermal;cooling;
